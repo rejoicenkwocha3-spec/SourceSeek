@@ -1,0 +1,35 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/newsreader/400.css';
+@import '@fontsource/newsreader/500.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@tailwind base; @tailwind components; @tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white font-sans text-ink antialiased; }
+h1, h2, h3 { @apply font-serif font-normal tracking-tight; }
+.eyebrow { @apply font-mono text-xs uppercase tracking-widest; }
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.grid-bg-light {
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.btn { @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-[15px] font-medium transition-colors disabled:opacity-50; }
+.btn-white { @apply btn bg-white text-ink hover:bg-neutral-100; }
+.btn-black { @apply btn bg-ink text-white hover:bg-neutral-800; }
+.btn-ghost-blue { @apply btn bg-white/15 text-white hover:bg-white/25; }
+.btn-gray { @apply btn bg-paper text-ink hover:bg-neutral-200; }
+.btn-brand { @apply btn bg-brand text-white hover:bg-[#0f0fc0]; }
+.input { @apply w-full border border-neutral-300 bg-white px-3.5 py-3 text-[15px] outline-none focus:border-brand; }
+.label { @apply mb-1.5 block text-sm font-medium; }
+.fade-in { animation: fade .6s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
